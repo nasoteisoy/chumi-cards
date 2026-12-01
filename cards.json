@@ -1,0 +1,722 @@
+{
+  "title": "Chumi's Cards",
+  "generatedAt": "2026-12-01T01:37:54Z",
+  "sourceCount": 45,
+  "groupCount": 44,
+  "cards": [
+    {
+      "slug": "01-snorunt",
+      "name": "Snorunt",
+      "copies": [
+        {
+          "file": "01-snorunt.jpg",
+          "id": "01-snorunt",
+          "thumb": "img/thumbs/01-snorunt.jpg",
+          "full": "img/full/01-snorunt.jpg",
+          "thumbW": 400,
+          "thumbH": 554,
+          "fullW": 763,
+          "fullH": 1057
+        }
+      ]
+    },
+    {
+      "slug": "02-larvesta",
+      "name": "Larvesta",
+      "copies": [
+        {
+          "file": "02-larvesta.jpg",
+          "id": "02-larvesta",
+          "thumb": "img/thumbs/02-larvesta.jpg",
+          "full": "img/full/02-larvesta.jpg",
+          "thumbW": 400,
+          "thumbH": 553,
+          "fullW": 764,
+          "fullH": 1057
+        }
+      ]
+    },
+    {
+      "slug": "03-starly",
+      "name": "Starly",
+      "copies": [
+        {
+          "file": "03-starly.jpg",
+          "id": "03-starly",
+          "thumb": "img/thumbs/03-starly.jpg",
+          "full": "img/full/03-starly.jpg",
+          "thumbW": 400,
+          "thumbH": 554,
+          "fullW": 762,
+          "fullH": 1056
+        }
+      ]
+    },
+    {
+      "slug": "04-helioptile",
+      "name": "Helioptile",
+      "copies": [
+        {
+          "file": "04-helioptile.jpg",
+          "id": "04-helioptile",
+          "thumb": "img/thumbs/04-helioptile.jpg",
+          "full": "img/full/04-helioptile.jpg",
+          "thumbW": 400,
+          "thumbH": 555,
+          "fullW": 762,
+          "fullH": 1057
+        }
+      ]
+    },
+    {
+      "slug": "05-clefairy",
+      "name": "Clefairy",
+      "copies": [
+        {
+          "file": "05-clefairy.jpg",
+          "id": "05-clefairy",
+          "thumb": "img/thumbs/05-clefairy.jpg",
+          "full": "img/full/05-clefairy.jpg",
+          "thumbW": 400,
+          "thumbH": 554,
+          "fullW": 763,
+          "fullH": 1056
+        }
+      ]
+    },
+    {
+      "slug": "06-corphish",
+      "name": "Corphish",
+      "copies": [
+        {
+          "file": "06-corphish.jpg",
+          "id": "06-corphish",
+          "thumb": "img/thumbs/06-corphish.jpg",
+          "full": "img/full/06-corphish.jpg",
+          "thumbW": 400,
+          "thumbH": 554,
+          "fullW": 762,
+          "fullH": 1056
+        }
+      ]
+    },
+    {
+      "slug": "07-chandelure",
+      "name": "Chandelure",
+      "copies": [
+        {
+          "file": "07-chandelure.jpg",
+          "id": "07-chandelure",
+          "thumb": "img/thumbs/07-chandelure.jpg",
+          "full": "img/full/07-chandelure.jpg",
+          "thumbW": 400,
+          "thumbH": 555,
+          "fullW": 763,
+          "fullH": 1058
+        }
+      ]
+    },
+    {
+      "slug": "08-exeggcute",
+      "name": "Exeggcute",
+      "copies": [
+        {
+          "file": "08-exeggcute.jpg",
+          "id": "08-exeggcute",
+          "thumb": "img/thumbs/08-exeggcute.jpg",
+          "full": "img/full/08-exeggcute.jpg",
+          "thumbW": 400,
+          "thumbH": 554,
+          "fullW": 762,
+          "fullH": 1056
+        }
+      ]
+    },
+    {
+      "slug": "09-riolu",
+      "name": "Riolu",
+      "copies": [
+        {
+          "file": "09-riolu.jpg",
+          "id": "09-riolu",
+          "thumb": "img/thumbs/09-riolu.jpg",
+          "full": "img/full/09-riolu.jpg",
+          "thumbW": 400,
+          "thumbH": 554,
+          "fullW": 763,
+          "fullH": 1056
+        }
+      ]
+    },
+    {
+      "slug": "10-shuppet",
+      "name": "Shuppet",
+      "copies": [
+        {
+          "file": "10-shuppet.jpg",
+          "id": "10-shuppet",
+          "thumb": "img/thumbs/10-shuppet.jpg",
+          "full": "img/full/10-shuppet.jpg",
+          "thumbW": 400,
+          "thumbH": 553,
+          "fullW": 763,
+          "fullH": 1055
+        }
+      ]
+    },
+    {
+      "slug": "11-hatenna",
+      "name": "Hatenna",
+      "copies": [
+        {
+          "file": "11-hatenna.jpg",
+          "id": "11-hatenna",
+          "thumb": "img/thumbs/11-hatenna.jpg",
+          "full": "img/full/11-hatenna.jpg",
+          "thumbW": 400,
+          "thumbH": 552,
+          "fullW": 763,
+          "fullH": 1053
+        },
+        {
+          "file": "15-hatenna.jpg",
+          "id": "15-hatenna",
+          "thumb": "img/thumbs/15-hatenna.jpg",
+          "full": "img/full/15-hatenna.jpg",
+          "thumbW": 400,
+          "thumbH": 553,
+          "fullW": 764,
+          "fullH": 1056
+        }
+      ]
+    },
+    {
+      "slug": "12-lapras",
+      "name": "Lapras",
+      "copies": [
+        {
+          "file": "12-lapras.jpg",
+          "id": "12-lapras",
+          "thumb": "img/thumbs/12-lapras.jpg",
+          "full": "img/full/12-lapras.jpg",
+          "thumbW": 400,
+          "thumbH": 553,
+          "fullW": 763,
+          "fullH": 1054
+        }
+      ]
+    },
+    {
+      "slug": "13-impidimp",
+      "name": "Impidimp",
+      "copies": [
+        {
+          "file": "13-impidimp.jpg",
+          "id": "13-impidimp",
+          "thumb": "img/thumbs/13-impidimp.jpg",
+          "full": "img/full/13-impidimp.jpg",
+          "thumbW": 400,
+          "thumbH": 555,
+          "fullW": 761,
+          "fullH": 1056
+        }
+      ]
+    },
+    {
+      "slug": "14-cherubi",
+      "name": "Cherubi",
+      "copies": [
+        {
+          "file": "14-cherubi.jpg",
+          "id": "14-cherubi",
+          "thumb": "img/thumbs/14-cherubi.jpg",
+          "full": "img/full/14-cherubi.jpg",
+          "thumbW": 400,
+          "thumbH": 554,
+          "fullW": 762,
+          "fullH": 1055
+        }
+      ]
+    },
+    {
+      "slug": "16-turtwig",
+      "name": "Turtwig",
+      "copies": [
+        {
+          "file": "16-turtwig.jpg",
+          "id": "16-turtwig",
+          "thumb": "img/thumbs/16-turtwig.jpg",
+          "full": "img/full/16-turtwig.jpg",
+          "thumbW": 400,
+          "thumbH": 555,
+          "fullW": 762,
+          "fullH": 1057
+        }
+      ]
+    },
+    {
+      "slug": "17-axew",
+      "name": "Axew",
+      "copies": [
+        {
+          "file": "17-axew.jpg",
+          "id": "17-axew",
+          "thumb": "img/thumbs/17-axew.jpg",
+          "full": "img/full/17-axew.jpg",
+          "thumbW": 400,
+          "thumbH": 553,
+          "fullW": 763,
+          "fullH": 1054
+        }
+      ]
+    },
+    {
+      "slug": "18-inkay",
+      "name": "Inkay",
+      "copies": [
+        {
+          "file": "18-inkay.jpg",
+          "id": "18-inkay",
+          "thumb": "img/thumbs/18-inkay.jpg",
+          "full": "img/full/18-inkay.jpg",
+          "thumbW": 400,
+          "thumbH": 553,
+          "fullW": 763,
+          "fullH": 1055
+        }
+      ]
+    },
+    {
+      "slug": "19-zapdos",
+      "name": "Zapdos",
+      "copies": [
+        {
+          "file": "19-zapdos.jpg",
+          "id": "19-zapdos",
+          "thumb": "img/thumbs/19-zapdos.jpg",
+          "full": "img/full/19-zapdos.jpg",
+          "thumbW": 400,
+          "thumbH": 556,
+          "fullW": 762,
+          "fullH": 1060
+        }
+      ]
+    },
+    {
+      "slug": "20-grubbin",
+      "name": "Grubbin",
+      "copies": [
+        {
+          "file": "20-grubbin.jpg",
+          "id": "20-grubbin",
+          "thumb": "img/thumbs/20-grubbin.jpg",
+          "full": "img/full/20-grubbin.jpg",
+          "thumbW": 400,
+          "thumbH": 554,
+          "fullW": 763,
+          "fullH": 1057
+        }
+      ]
+    },
+    {
+      "slug": "21-roselia",
+      "name": "Roselia",
+      "copies": [
+        {
+          "file": "21-roselia.jpg",
+          "id": "21-roselia",
+          "thumb": "img/thumbs/21-roselia.jpg",
+          "full": "img/full/21-roselia.jpg",
+          "thumbW": 400,
+          "thumbH": 554,
+          "fullW": 763,
+          "fullH": 1056
+        }
+      ]
+    },
+    {
+      "slug": "22-scorbunny",
+      "name": "Scorbunny",
+      "copies": [
+        {
+          "file": "22-scorbunny.jpg",
+          "id": "22-scorbunny",
+          "thumb": "img/thumbs/22-scorbunny.jpg",
+          "full": "img/full/22-scorbunny.jpg",
+          "thumbW": 400,
+          "thumbH": 554,
+          "fullW": 762,
+          "fullH": 1055
+        }
+      ]
+    },
+    {
+      "slug": "23-emolga",
+      "name": "Emolga",
+      "copies": [
+        {
+          "file": "23-emolga.jpg",
+          "id": "23-emolga",
+          "thumb": "img/thumbs/23-emolga.jpg",
+          "full": "img/full/23-emolga.jpg",
+          "thumbW": 400,
+          "thumbH": 554,
+          "fullW": 762,
+          "fullH": 1056
+        }
+      ]
+    },
+    {
+      "slug": "24-yanma",
+      "name": "Yanma",
+      "copies": [
+        {
+          "file": "24-yanma.jpg",
+          "id": "24-yanma",
+          "thumb": "img/thumbs/24-yanma.jpg",
+          "full": "img/full/24-yanma.jpg",
+          "thumbW": 400,
+          "thumbH": 552,
+          "fullW": 764,
+          "fullH": 1054
+        }
+      ]
+    },
+    {
+      "slug": "25-slugma",
+      "name": "Slugma",
+      "copies": [
+        {
+          "file": "25-slugma.jpg",
+          "id": "25-slugma",
+          "thumb": "img/thumbs/25-slugma.jpg",
+          "full": "img/full/25-slugma.jpg",
+          "thumbW": 400,
+          "thumbH": 554,
+          "fullW": 761,
+          "fullH": 1054
+        }
+      ]
+    },
+    {
+      "slug": "26-galarian-meowth",
+      "name": "Galarian Meowth",
+      "copies": [
+        {
+          "file": "26-galarian-meowth.jpg",
+          "id": "26-galarian-meowth",
+          "thumb": "img/thumbs/26-galarian-meowth.jpg",
+          "full": "img/full/26-galarian-meowth.jpg",
+          "thumbW": 400,
+          "thumbH": 554,
+          "fullW": 763,
+          "fullH": 1056
+        }
+      ]
+    },
+    {
+      "slug": "27-aron",
+      "name": "Aron",
+      "copies": [
+        {
+          "file": "27-aron.jpg",
+          "id": "27-aron",
+          "thumb": "img/thumbs/27-aron.jpg",
+          "full": "img/full/27-aron.jpg",
+          "thumbW": 400,
+          "thumbH": 553,
+          "fullW": 763,
+          "fullH": 1055
+        }
+      ]
+    },
+    {
+      "slug": "28-electabuzz",
+      "name": "Electabuzz",
+      "copies": [
+        {
+          "file": "28-electabuzz.jpg",
+          "id": "28-electabuzz",
+          "thumb": "img/thumbs/28-electabuzz.jpg",
+          "full": "img/full/28-electabuzz.jpg",
+          "thumbW": 400,
+          "thumbH": 556,
+          "fullW": 761,
+          "fullH": 1057
+        }
+      ]
+    },
+    {
+      "slug": "29-shinx",
+      "name": "Shinx",
+      "copies": [
+        {
+          "file": "29-shinx.jpg",
+          "id": "29-shinx",
+          "thumb": "img/thumbs/29-shinx.jpg",
+          "full": "img/full/29-shinx.jpg",
+          "thumbW": 400,
+          "thumbH": 554,
+          "fullW": 763,
+          "fullH": 1056
+        }
+      ]
+    },
+    {
+      "slug": "30-eevee",
+      "name": "Eevee",
+      "copies": [
+        {
+          "file": "30-eevee.jpg",
+          "id": "30-eevee",
+          "thumb": "img/thumbs/30-eevee.jpg",
+          "full": "img/full/30-eevee.jpg",
+          "thumbW": 400,
+          "thumbH": 553,
+          "fullW": 763,
+          "fullH": 1054
+        }
+      ]
+    },
+    {
+      "slug": "31-charizard",
+      "name": "Charizard",
+      "copies": [
+        {
+          "file": "31-charizard.jpg",
+          "id": "31-charizard",
+          "thumb": "img/thumbs/31-charizard.jpg",
+          "full": "img/full/31-charizard.jpg",
+          "thumbW": 400,
+          "thumbH": 550,
+          "fullW": 766,
+          "fullH": 1054
+        }
+      ]
+    },
+    {
+      "slug": "32-hawlucha",
+      "name": "Hawlucha",
+      "copies": [
+        {
+          "file": "32-hawlucha.jpg",
+          "id": "32-hawlucha",
+          "thumb": "img/thumbs/32-hawlucha.jpg",
+          "full": "img/full/32-hawlucha.jpg",
+          "thumbW": 400,
+          "thumbH": 552,
+          "fullW": 764,
+          "fullH": 1054
+        }
+      ]
+    },
+    {
+      "slug": "33-rockruff",
+      "name": "Rockruff",
+      "copies": [
+        {
+          "file": "33-rockruff.jpg",
+          "id": "33-rockruff",
+          "thumb": "img/thumbs/33-rockruff.jpg",
+          "full": "img/full/33-rockruff.jpg",
+          "thumbW": 400,
+          "thumbH": 554,
+          "fullW": 761,
+          "fullH": 1054
+        }
+      ]
+    },
+    {
+      "slug": "34-pancham",
+      "name": "Pancham",
+      "copies": [
+        {
+          "file": "34-pancham.jpg",
+          "id": "34-pancham",
+          "thumb": "img/thumbs/34-pancham.jpg",
+          "full": "img/full/34-pancham.jpg",
+          "thumbW": 400,
+          "thumbH": 553,
+          "fullW": 764,
+          "fullH": 1056
+        }
+      ]
+    },
+    {
+      "slug": "35-sawk",
+      "name": "Sawk",
+      "copies": [
+        {
+          "file": "35-sawk.jpg",
+          "id": "35-sawk",
+          "thumb": "img/thumbs/35-sawk.jpg",
+          "full": "img/full/35-sawk.jpg",
+          "thumbW": 400,
+          "thumbH": 553,
+          "fullW": 764,
+          "fullH": 1057
+        }
+      ]
+    },
+    {
+      "slug": "36-nosepass",
+      "name": "Nosepass",
+      "copies": [
+        {
+          "file": "36-nosepass.jpg",
+          "id": "36-nosepass",
+          "thumb": "img/thumbs/36-nosepass.jpg",
+          "full": "img/full/36-nosepass.jpg",
+          "thumbW": 400,
+          "thumbH": 554,
+          "fullW": 763,
+          "fullH": 1057
+        }
+      ]
+    },
+    {
+      "slug": "37-pawniard",
+      "name": "Pawniard",
+      "copies": [
+        {
+          "file": "37-pawniard.jpg",
+          "id": "37-pawniard",
+          "thumb": "img/thumbs/37-pawniard.jpg",
+          "full": "img/full/37-pawniard.jpg",
+          "thumbW": 400,
+          "thumbH": 553,
+          "fullW": 763,
+          "fullH": 1054
+        }
+      ]
+    },
+    {
+      "slug": "38-eevee",
+      "name": "Eevee",
+      "copies": [
+        {
+          "file": "38-eevee.jpg",
+          "id": "38-eevee",
+          "thumb": "img/thumbs/38-eevee.jpg",
+          "full": "img/full/38-eevee.jpg",
+          "thumbW": 400,
+          "thumbH": 552,
+          "fullW": 764,
+          "fullH": 1054
+        }
+      ]
+    },
+    {
+      "slug": "39-yungoos",
+      "name": "Yungoos",
+      "copies": [
+        {
+          "file": "39-yungoos.jpg",
+          "id": "39-yungoos",
+          "thumb": "img/thumbs/39-yungoos.jpg",
+          "full": "img/full/39-yungoos.jpg",
+          "thumbW": 400,
+          "thumbH": 554,
+          "fullW": 762,
+          "fullH": 1056
+        }
+      ]
+    },
+    {
+      "slug": "40-kubfu",
+      "name": "Kubfu",
+      "copies": [
+        {
+          "file": "40-kubfu.jpg",
+          "id": "40-kubfu",
+          "thumb": "img/thumbs/40-kubfu.jpg",
+          "full": "img/full/40-kubfu.jpg",
+          "thumbW": 400,
+          "thumbH": 552,
+          "fullW": 764,
+          "fullH": 1055
+        }
+      ]
+    },
+    {
+      "slug": "41-jigglypuff",
+      "name": "Jigglypuff",
+      "copies": [
+        {
+          "file": "41-jigglypuff.jpg",
+          "id": "41-jigglypuff",
+          "thumb": "img/thumbs/41-jigglypuff.jpg",
+          "full": "img/full/41-jigglypuff.jpg",
+          "thumbW": 400,
+          "thumbH": 554,
+          "fullW": 767,
+          "fullH": 1062
+        }
+      ]
+    },
+    {
+      "slug": "42-blipbug",
+      "name": "Blipbug",
+      "copies": [
+        {
+          "file": "42-blipbug.jpg",
+          "id": "42-blipbug",
+          "thumb": "img/thumbs/42-blipbug.jpg",
+          "full": "img/full/42-blipbug.jpg",
+          "thumbW": 400,
+          "thumbH": 554,
+          "fullW": 763,
+          "fullH": 1057
+        }
+      ]
+    },
+    {
+      "slug": "43-dragonite",
+      "name": "Dragonite",
+      "copies": [
+        {
+          "file": "43-dragonite.jpg",
+          "id": "43-dragonite",
+          "thumb": "img/thumbs/43-dragonite.jpg",
+          "full": "img/full/43-dragonite.jpg",
+          "thumbW": 400,
+          "thumbH": 554,
+          "fullW": 764,
+          "fullH": 1059
+        }
+      ]
+    },
+    {
+      "slug": "44-diglett",
+      "name": "Diglett",
+      "copies": [
+        {
+          "file": "44-diglett.jpg",
+          "id": "44-diglett",
+          "thumb": "img/thumbs/44-diglett.jpg",
+          "full": "img/full/44-diglett.jpg",
+          "thumbW": 400,
+          "thumbH": 554,
+          "fullW": 762,
+          "fullH": 1055
+        }
+      ]
+    },
+    {
+      "slug": "45-shinx",
+      "name": "Shinx",
+      "copies": [
+        {
+          "file": "45-shinx.jpg",
+          "id": "45-shinx",
+          "thumb": "img/thumbs/45-shinx.jpg",
+          "full": "img/full/45-shinx.jpg",
+          "thumbW": 400,
+          "thumbH": 553,
+          "fullW": 762,
+          "fullH": 1054
+        }
+      ]
+    }
+  ]
+}
