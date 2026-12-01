@@ -1,4 +1,4 @@
-const CACHE = "chumi-cards-v1";
+const CACHE = "chumi-cards-v2";
 const PRECACHE = [
   "./",
   "./index.html",

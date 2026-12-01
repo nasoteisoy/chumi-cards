@@ -1,6 +1,8 @@
 (() => {
   "use strict";
 
+  const MUTE_KEY = "ccc_mute";
+
   const state = {
     cards: [],
     query: "",
@@ -9,6 +11,7 @@
     groupIndex: 0,
     copyIndex: 0,
     lastActive: null,
+    muted: false,
   };
 
   const els = {
@@ -16,6 +19,9 @@
     empty: document.getElementById("empty"),
     search: document.getElementById("search"),
     dupesBtn: document.getElementById("dupes-btn"),
+    muteBtn: document.getElementById("mute-btn"),
+    viewerMuteBtn: document.getElementById("viewer-mute-btn"),
+    speakBtn: document.getElementById("speak-btn"),
     viewer: document.getElementById("viewer"),
     stage: document.getElementById("stage"),
     img: document.getElementById("viewer-img"),
@@ -28,6 +34,88 @@
 
   const normalize = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, "");
 
+  let currentAudio = null;
+
+  function stopSpeech() {
+    if (currentAudio) {
+      try {
+        currentAudio.pause();
+        currentAudio.currentTime = 0;
+      } catch {
+        /* ignore */
+      }
+      currentAudio = null;
+    }
+    if (window.speechSynthesis) {
+      window.speechSynthesis.cancel();
+    }
+  }
+
+  function pickVoice() {
+    if (!window.speechSynthesis) return null;
+    const voices = window.speechSynthesis.getVoices() || [];
+    const en = voices.filter((v) => /^en\b/i.test(v.lang));
+    return (
+      en.find((v) => /samantha|google us english|siri|karen|moira|daniel/i.test(v.name)) ||
+      en.find((v) => v.localService) ||
+      en[0] ||
+      null
+    );
+  }
+
+  function speakTTS(text) {
+    if (!window.speechSynthesis || !text) return;
+    const utter = new SpeechSynthesisUtterance(text);
+    utter.lang = "en-US";
+    utter.rate = 1;
+    utter.pitch = 1;
+    const voice = pickVoice();
+    if (voice) utter.voice = voice;
+    window.speechSynthesis.speak(utter);
+  }
+
+  function speakGroup(group, { force = false } = {}) {
+    if (!group) return;
+    if (state.muted && !force) return;
+    if (force && state.muted) setMuted(false);
+    stopSpeech();
+    const clip = group.audio;
+    if (clip) {
+      const audio = new Audio(clip);
+      currentAudio = audio;
+      const play = audio.play();
+      if (play && typeof play.catch === "function") {
+        play.catch(() => {
+          if (currentAudio === audio) speakTTS(group.speak || group.name);
+        });
+      }
+      return;
+    }
+    speakTTS(group.speak || group.name);
+  }
+
+  function speakCurrent(opts) {
+    const now = current();
+    if (now) speakGroup(now.group, opts);
+  }
+
+  function setMuted(muted) {
+    state.muted = !!muted;
+    try {
+      localStorage.setItem(MUTE_KEY, state.muted ? "1" : "0");
+    } catch {
+      /* ignore */
+    }
+    [els.muteBtn, els.viewerMuteBtn].forEach((btn) => {
+      if (!btn) return;
+      btn.classList.toggle("is-muted", state.muted);
+      btn.setAttribute("aria-pressed", state.muted ? "true" : "false");
+      btn.setAttribute("aria-label", state.muted ? "Unmute names" : "Mute names");
+      btn.setAttribute("title", state.muted ? "Unmute names" : "Mute names");
+    });
+    if (state.muted) stopSpeech();
+  }
+
   function visibleCards() {
     const q = state.query.trim().toLowerCase();
     const nq = normalize(state.query);
@@ -37,7 +125,8 @@
       return (
         card.name.toLowerCase().includes(q) ||
         card.slug.includes(q) ||
-        normalize(card.name).includes(nq)
+        normalize(card.name).includes(nq) ||
+        (card.speak && card.speak.toLowerCase().includes(q))
       );
     });
   }
@@ -95,12 +184,25 @@
     const urls = [];
     const prev = step(-1, now);
     const next = step(1, now);
-    if (prev) urls.push(prev.copy.full, prev.copy.thumb);
-    if (next) urls.push(next.copy.full, next.copy.thumb);
+    if (prev) {
+      urls.push(prev.copy.full, prev.copy.thumb);
+      if (prev.group.audio) urls.push(prev.group.audio);
+    }
+    if (next) {
+      urls.push(next.copy.full, next.copy.thumb);
+      if (next.group.audio) urls.push(next.group.audio);
+    }
     now.group.copies.forEach((c) => urls.push(c.full));
     urls.forEach((src) => {
-      const im = new Image();
-      im.src = src;
+      if (!src) return;
+      if (/\.mp3($|\?)/i.test(src)) {
+        const a = new Audio();
+        a.preload = "auto";
+        a.src = src;
+      } else {
+        const im = new Image();
+        im.src = src;
+      }
     });
   }
 
@@ -161,6 +263,7 @@
     els.viewer.hidden = false;
     document.body.classList.add("locked");
     showCurrent();
+    speakCurrent();
     els.closeBtn.focus();
   }
 
@@ -170,17 +273,19 @@
     els.viewer.hidden = true;
     document.body.classList.remove("locked");
     resetDrag(0, 0, false);
+    stopSpeech();
     if (state.lastActive && typeof state.lastActive.focus === "function") {
       state.lastActive.focus();
     }
   }
 
-  function go(dir) {
+  function go(dir, { speak = true } = {}) {
     const next = step(dir);
     if (!next) return;
     state.groupIndex = next.groupIndex;
     state.copyIndex = next.copyIndex;
     showCurrent();
+    if (speak) speakCurrent();
   }
 
   let drag = null;
@@ -237,9 +342,11 @@
     const closeV = axis === "y" && dy > 80 && vy >= 0;
     if (goH) {
       const dir = dx < 0 ? 1 : -1;
+      const nxt = step(dir);
+      if (nxt) speakGroup(nxt.group);
       resetDrag(dir * -window.innerWidth, 0, true);
       window.setTimeout(() => {
-        go(dir);
+        go(dir, { speak: false });
       }, 160);
       return;
     }
@@ -278,6 +385,12 @@
       if (state.open) closeViewer();
       renderGrid();
     });
+    [els.muteBtn, els.viewerMuteBtn].forEach((btn) => {
+      if (btn) btn.addEventListener("click", () => setMuted(!state.muted));
+    });
+    if (els.speakBtn) {
+      els.speakBtn.addEventListener("click", () => speakCurrent({ force: true }));
+    }
     els.closeBtn.addEventListener("click", closeViewer);
     els.prevBtn.addEventListener("click", () => go(-1));
     els.nextBtn.addEventListener("click", () => go(1));
@@ -299,6 +412,12 @@
   }
 
   async function boot() {
+    try {
+      state.muted = localStorage.getItem(MUTE_KEY) === "1";
+    } catch {
+      state.muted = false;
+    }
+    setMuted(state.muted);
     bind();
     const res = await fetch("cards.json");
     if (!res.ok) throw new Error("Could not load cards.json");

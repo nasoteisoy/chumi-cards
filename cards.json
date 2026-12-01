@@ -1,6 +1,6 @@
 {
   "title": "Chumi's Cards",
-  "generatedAt": "2026-12-01T01:37:54Z",
+  "generatedAt": "2026-12-01T01:46:52Z",
   "sourceCount": 45,
   "groupCount": 44,
   "cards": [
@@ -18,7 +18,10 @@
           "fullW": 763,
           "fullH": 1057
         }
-      ]
+      ],
+      "dexId": 361,
+      "speak": "Snorunt",
+      "audio": "audio/names/361.mp3"
     },
     {
       "slug": "02-larvesta",
@@ -34,7 +37,10 @@
           "fullW": 764,
           "fullH": 1057
         }
-      ]
+      ],
+      "dexId": 636,
+      "speak": "Larvesta",
+      "audio": "audio/names/636.mp3"
     },
     {
       "slug": "03-starly",
@@ -50,7 +56,10 @@
           "fullW": 762,
           "fullH": 1056
         }
-      ]
+      ],
+      "dexId": 396,
+      "speak": "Starly",
+      "audio": "audio/names/396.mp3"
     },
     {
       "slug": "04-helioptile",
@@ -66,7 +75,10 @@
           "fullW": 762,
           "fullH": 1057
         }
-      ]
+      ],
+      "dexId": 694,
+      "speak": "Helioptile",
+      "audio": "audio/names/694.mp3"
     },
     {
       "slug": "05-clefairy",
@@ -82,7 +94,10 @@
           "fullW": 763,
           "fullH": 1056
         }
-      ]
+      ],
+      "dexId": 35,
+      "speak": "Clefairy",
+      "audio": "audio/names/35.mp3"
     },
     {
       "slug": "06-corphish",
@@ -98,7 +113,10 @@
           "fullW": 762,
           "fullH": 1056
         }
-      ]
+      ],
+      "dexId": 341,
+      "speak": "Corphish",
+      "audio": "audio/names/341.mp3"
     },
     {
       "slug": "07-chandelure",
@@ -114,7 +132,10 @@
           "fullW": 763,
           "fullH": 1058
         }
-      ]
+      ],
+      "dexId": 609,
+      "speak": "Chandelure",
+      "audio": "audio/names/609.mp3"
     },
     {
       "slug": "08-exeggcute",
@@ -130,7 +151,10 @@
           "fullW": 762,
           "fullH": 1056
         }
-      ]
+      ],
+      "dexId": 102,
+      "speak": "Exeggcute",
+      "audio": "audio/names/102.mp3"
     },
     {
       "slug": "09-riolu",
@@ -146,7 +170,10 @@
           "fullW": 763,
           "fullH": 1056
         }
-      ]
+      ],
+      "dexId": 447,
+      "speak": "Riolu",
+      "audio": "audio/names/447.mp3"
     },
     {
       "slug": "10-shuppet",
@@ -162,7 +189,10 @@
           "fullW": 763,
           "fullH": 1055
         }
-      ]
+      ],
+      "dexId": 353,
+      "speak": "Shuppet",
+      "audio": "audio/names/353.mp3"
     },
     {
       "slug": "11-hatenna",
@@ -188,7 +218,10 @@
           "fullW": 764,
           "fullH": 1056
         }
-      ]
+      ],
+      "dexId": 856,
+      "speak": "Hatenna",
+      "audio": "audio/names/856.mp3"
     },
     {
       "slug": "12-lapras",
@@ -204,7 +237,10 @@
           "fullW": 763,
           "fullH": 1054
         }
-      ]
+      ],
+      "dexId": 131,
+      "speak": "Lapras",
+      "audio": "audio/names/131.mp3"
     },
     {
       "slug": "13-impidimp",
@@ -220,7 +256,10 @@
           "fullW": 761,
           "fullH": 1056
         }
-      ]
+      ],
+      "dexId": 859,
+      "speak": "Impidimp",
+      "audio": "audio/names/859.mp3"
     },
     {
       "slug": "14-cherubi",
@@ -236,7 +275,10 @@
           "fullW": 762,
           "fullH": 1055
         }
-      ]
+      ],
+      "dexId": 420,
+      "speak": "Cherubi",
+      "audio": "audio/names/420.mp3"
     },
     {
       "slug": "16-turtwig",
@@ -252,7 +294,10 @@
           "fullW": 762,
           "fullH": 1057
         }
-      ]
+      ],
+      "dexId": 387,
+      "speak": "Turtwig",
+      "audio": "audio/names/387.mp3"
     },
     {
       "slug": "17-axew",
@@ -268,7 +313,10 @@
           "fullW": 763,
           "fullH": 1054
         }
-      ]
+      ],
+      "dexId": 610,
+      "speak": "Axew",
+      "audio": "audio/names/610.mp3"
     },
     {
       "slug": "18-inkay",
@@ -284,7 +332,10 @@
           "fullW": 763,
           "fullH": 1055
         }
-      ]
+      ],
+      "dexId": 686,
+      "speak": "Inkay",
+      "audio": "audio/names/686.mp3"
     },
     {
       "slug": "19-zapdos",
@@ -300,7 +351,10 @@
           "fullW": 762,
           "fullH": 1060
         }
-      ]
+      ],
+      "dexId": 145,
+      "speak": "Zapdos",
+      "audio": "audio/names/145.mp3"
     },
     {
       "slug": "20-grubbin",
@@ -316,7 +370,10 @@
           "fullW": 763,
           "fullH": 1057
         }
-      ]
+      ],
+      "dexId": 736,
+      "speak": "Grubbin",
+      "audio": "audio/names/736.mp3"
     },
     {
       "slug": "21-roselia",
@@ -332,7 +389,10 @@
           "fullW": 763,
           "fullH": 1056
         }
-      ]
+      ],
+      "dexId": 315,
+      "speak": "Roselia",
+      "audio": "audio/names/315.mp3"
     },
     {
       "slug": "22-scorbunny",
@@ -348,7 +408,10 @@
           "fullW": 762,
           "fullH": 1055
         }
-      ]
+      ],
+      "dexId": 813,
+      "speak": "Scorbunny",
+      "audio": "audio/names/813.mp3"
     },
     {
       "slug": "23-emolga",
@@ -364,7 +427,10 @@
           "fullW": 762,
           "fullH": 1056
         }
-      ]
+      ],
+      "dexId": 587,
+      "speak": "Emolga",
+      "audio": "audio/names/587.mp3"
     },
     {
       "slug": "24-yanma",
@@ -380,7 +446,10 @@
           "fullW": 764,
           "fullH": 1054
         }
-      ]
+      ],
+      "dexId": 193,
+      "speak": "Yanma",
+      "audio": "audio/names/193.mp3"
     },
     {
       "slug": "25-slugma",
@@ -396,7 +465,10 @@
           "fullW": 761,
           "fullH": 1054
         }
-      ]
+      ],
+      "dexId": 218,
+      "speak": "Slugma",
+      "audio": "audio/names/218.mp3"
     },
     {
       "slug": "26-galarian-meowth",
@@ -412,7 +484,10 @@
           "fullW": 763,
           "fullH": 1056
         }
-      ]
+      ],
+      "dexId": 52,
+      "speak": "Galarian Meowth",
+      "audio": null
     },
     {
       "slug": "27-aron",
@@ -428,7 +503,10 @@
           "fullW": 763,
           "fullH": 1055
         }
-      ]
+      ],
+      "dexId": 304,
+      "speak": "Aron",
+      "audio": "audio/names/304.mp3"
     },
     {
       "slug": "28-electabuzz",
@@ -444,7 +522,10 @@
           "fullW": 761,
           "fullH": 1057
         }
-      ]
+      ],
+      "dexId": 125,
+      "speak": "Electabuzz",
+      "audio": "audio/names/125.mp3"
     },
     {
       "slug": "29-shinx",
@@ -460,7 +541,10 @@
           "fullW": 763,
           "fullH": 1056
         }
-      ]
+      ],
+      "dexId": 403,
+      "speak": "Shinx",
+      "audio": "audio/names/403.mp3"
     },
     {
       "slug": "30-eevee",
@@ -476,7 +560,10 @@
           "fullW": 763,
           "fullH": 1054
         }
-      ]
+      ],
+      "dexId": 133,
+      "speak": "Eevee",
+      "audio": "audio/names/133.mp3"
     },
     {
       "slug": "31-charizard",
@@ -492,7 +579,10 @@
           "fullW": 766,
           "fullH": 1054
         }
-      ]
+      ],
+      "dexId": 6,
+      "speak": "Charizard",
+      "audio": "audio/names/6.mp3"
     },
     {
       "slug": "32-hawlucha",
@@ -508,7 +598,10 @@
           "fullW": 764,
           "fullH": 1054
         }
-      ]
+      ],
+      "dexId": 701,
+      "speak": "Hawlucha",
+      "audio": "audio/names/701.mp3"
     },
     {
       "slug": "33-rockruff",
@@ -524,7 +617,10 @@
           "fullW": 761,
           "fullH": 1054
         }
-      ]
+      ],
+      "dexId": 744,
+      "speak": "Rockruff",
+      "audio": "audio/names/744.mp3"
     },
     {
       "slug": "34-pancham",
@@ -540,7 +636,10 @@
           "fullW": 764,
           "fullH": 1056
         }
-      ]
+      ],
+      "dexId": 674,
+      "speak": "Pancham",
+      "audio": "audio/names/674.mp3"
     },
     {
       "slug": "35-sawk",
@@ -556,7 +655,10 @@
           "fullW": 764,
           "fullH": 1057
         }
-      ]
+      ],
+      "dexId": 539,
+      "speak": "Sawk",
+      "audio": "audio/names/539.mp3"
     },
     {
       "slug": "36-nosepass",
@@ -572,7 +674,10 @@
           "fullW": 763,
           "fullH": 1057
         }
-      ]
+      ],
+      "dexId": 299,
+      "speak": "Nosepass",
+      "audio": "audio/names/299.mp3"
     },
     {
       "slug": "37-pawniard",
@@ -588,7 +693,10 @@
           "fullW": 763,
           "fullH": 1054
         }
-      ]
+      ],
+      "dexId": 624,
+      "speak": "Pawniard",
+      "audio": "audio/names/624.mp3"
     },
     {
       "slug": "38-eevee",
@@ -604,7 +712,10 @@
           "fullW": 764,
           "fullH": 1054
         }
-      ]
+      ],
+      "dexId": 133,
+      "speak": "Eevee",
+      "audio": "audio/names/133.mp3"
     },
     {
       "slug": "39-yungoos",
@@ -620,7 +731,10 @@
           "fullW": 762,
           "fullH": 1056
         }
-      ]
+      ],
+      "dexId": 734,
+      "speak": "Yungoos",
+      "audio": "audio/names/734.mp3"
     },
     {
       "slug": "40-kubfu",
@@ -636,7 +750,10 @@
           "fullW": 764,
           "fullH": 1055
         }
-      ]
+      ],
+      "dexId": 891,
+      "speak": "Kubfu",
+      "audio": "audio/names/891.mp3"
     },
     {
       "slug": "41-jigglypuff",
@@ -652,7 +769,10 @@
           "fullW": 767,
           "fullH": 1062
         }
-      ]
+      ],
+      "dexId": 39,
+      "speak": "Jigglypuff",
+      "audio": "audio/names/39.mp3"
     },
     {
       "slug": "42-blipbug",
@@ -668,7 +788,10 @@
           "fullW": 763,
           "fullH": 1057
         }
-      ]
+      ],
+      "dexId": 824,
+      "speak": "Blipbug",
+      "audio": "audio/names/824.mp3"
     },
     {
       "slug": "43-dragonite",
@@ -684,7 +807,10 @@
           "fullW": 764,
           "fullH": 1059
         }
-      ]
+      ],
+      "dexId": 149,
+      "speak": "Dragonite",
+      "audio": "audio/names/149.mp3"
     },
     {
       "slug": "44-diglett",
@@ -700,7 +826,10 @@
           "fullW": 762,
           "fullH": 1055
         }
-      ]
+      ],
+      "dexId": 50,
+      "speak": "Diglett",
+      "audio": "audio/names/50.mp3"
     },
     {
       "slug": "45-shinx",
@@ -716,7 +845,10 @@
           "fullW": 762,
           "fullH": 1054
         }
-      ]
+      ],
+      "dexId": 403,
+      "speak": "Shinx",
+      "audio": "audio/names/403.mp3"
     }
   ]
 }

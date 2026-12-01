@@ -10,7 +10,7 @@
   <meta name="apple-mobile-web-app-title" content="Chumi's Cards">
   <meta name="description" content="A simple photo gallery of Chumi's cards.">
   <title>Chumi's Cards</title>
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/style.css?v=r2">
   <link rel="manifest" href="manifest.json">
   <link rel="icon" type="image/png" href="img/favicon.png">
   <link rel="apple-touch-icon" href="img/icon-192.png">
@@ -37,6 +37,16 @@
         </svg>
         <input id="search" type="search" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" aria-label="Search cards">
       </label>
+      <button type="button" id="mute-btn" class="icon-btn" aria-pressed="false" aria-label="Mute names" title="Mute names">
+        <svg class="ic-speak" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false">
+          <path d="M4 9.5v5h3.2L12 18.5V5.5L7.2 9.5H4z" fill="currentColor"/>
+          <path d="M15.2 8.4a4 4 0 0 1 0 7.2M17.6 6a7 7 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <svg class="ic-muted" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false">
+          <path d="M4 9.5v5h3.2L12 18.5V5.5L7.2 9.5H4z" fill="currentColor"/>
+          <path d="M16 9.2 21 16.5M21 9.2 16 16.5" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>
+        </svg>
+      </button>
       <button type="button" id="dupes-btn" class="icon-btn" aria-pressed="false" aria-label="Show only duplicates" title="Show only duplicates">
         <svg viewBox="0 0 28 28" width="26" height="26" aria-hidden="true" focusable="false">
           <rect x="3" y="7" width="15" height="16" rx="2.2" fill="#fff" stroke="currentColor" stroke-width="1.7"/>
@@ -59,30 +69,48 @@
   </main>
 
   <div id="viewer" class="viewer" hidden>
+    <button type="button" id="viewer-mute-btn" class="icon-btn viewer-mute-btn" aria-pressed="false" aria-label="Mute names" title="Mute names">
+      <svg class="ic-speak" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false">
+        <path d="M4 9.5v5h3.2L12 18.5V5.5L7.2 9.5H4z" fill="currentColor"/>
+        <path d="M15.2 8.4a4 4 0 0 1 0 7.2M17.6 6a7 7 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+      <svg class="ic-muted" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false">
+        <path d="M4 9.5v5h3.2L12 18.5V5.5L7.2 9.5H4z" fill="currentColor"/>
+        <path d="M16 9.2 21 16.5M21 9.2 16 16.5" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>
+      </svg>
+    </button>
     <button type="button" id="close-btn" class="icon-btn close-btn" aria-label="Close">
       <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" focusable="false">
         <path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
-      </svg>
-    </button>
-    <button type="button" id="prev-btn" class="nav-btn nav-prev" aria-label="Previous card">
-      <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false">
-        <path d="M15 5 8 12l7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
-    </button>
-    <button type="button" id="next-btn" class="nav-btn nav-next" aria-label="Next card">
-      <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false">
-        <path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
       </svg>
     </button>
     <div id="stage" class="stage">
       <img id="viewer-img" alt="">
     </div>
     <div class="viewer-meta">
-      <div id="viewer-name" class="viewer-name"></div>
-      <div id="viewer-copies" class="viewer-copies" hidden></div>
+      <button type="button" id="prev-btn" class="icon-btn meta-nav" aria-label="Previous card">
+        <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false">
+          <path d="M15 5 8 12l7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+      <div class="viewer-mid">
+        <div id="viewer-name" class="viewer-name"></div>
+        <div id="viewer-copies" class="viewer-copies" hidden></div>
+      </div>
+      <button type="button" id="speak-btn" class="icon-btn speak-btn" aria-label="Hear name" title="Hear name">
+        <svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true" focusable="false">
+          <path d="M3.5 9.2v5.6h3.4L12 19.5V4.5L6.9 9.2H3.5z" fill="currentColor"/>
+          <path d="M16 8.2a4.3 4.3 0 0 1 0 7.6M18.7 5.6a7.6 7.6 0 0 1 0 12.8" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>
+        </svg>
+      </button>
+      <button type="button" id="next-btn" class="icon-btn meta-nav" aria-label="Next card">
+        <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false">
+          <path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
     </div>
   </div>
 
-  <script src="js/app.js"></script>
+  <script src="js/app.js?v=r2"></script>
 </body>
 </html>

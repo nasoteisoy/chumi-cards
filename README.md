@@ -43,3 +43,9 @@ Add a new group when two scans are truly the same card. Then rebuild.
 
 - No tracking and no external CDNs. A small service worker caches the page and images after you visit them, so it keeps working reasonably well offline.
 - Title typography uses a simple card icon, not any official Pokémon logo.
+
+## Names out loud
+
+Opening a card (or swiping to the next one) plays the same name clip used by [Pokédex Terminal v5](https://nasoteisoy.github.io/ChummyPokeDex/) — the files in `audio/names/`. A speaker button in the viewer replays it. The header mute icon is saved in the browser.
+
+Galarian Meowth has no matching clip there, so the browser reads “Galarian Meowth” aloud instead. To rebuild audio paths after adding scans, keep `audio/national-ids.json` and `audio/form-overrides.json` next to the clips, then run `build.py`.
