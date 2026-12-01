@@ -1,0 +1,1132 @@
+{
+  "01-snorunt.jpg": {
+    "name_box": [
+      16.2,
+      3.6,
+      54.0,
+      7.2
+    ],
+    "moves": [
+      {
+        "name": "Headbutt",
+        "kind": "move",
+        "box": [
+          6.0,
+          62.62,
+          88.0,
+          6.4
+        ]
+      }
+    ]
+  },
+  "02-larvesta.jpg": {
+    "name_box": [
+      18.48,
+      3.61,
+      32,
+      6.4
+    ],
+    "moves": [
+      {
+        "name": "Live Coal",
+        "kind": "move",
+        "box": [
+          6.0,
+          62.68,
+          88.0,
+          6.4
+        ]
+      }
+    ]
+  },
+  "03-starly.jpg": {
+    "name_box": [
+      17.29,
+      3.14,
+      32,
+      7.64
+    ],
+    "moves": [
+      {
+        "name": "Claw",
+        "kind": "move",
+        "box": [
+          6.0,
+          60.39,
+          88.0,
+          6.4
+        ]
+      }
+    ]
+  },
+  "04-helioptile.jpg": {
+    "name_box": [
+      16.2,
+      3.6,
+      54.0,
+      7.2
+    ],
+    "moves": [
+      {
+        "name": "Static Shock",
+        "kind": "move",
+        "box": [
+          6.0,
+          58.7,
+          88.0,
+          6.4
+        ]
+      },
+      {
+        "name": "Rear Kick",
+        "kind": "move",
+        "box": [
+          6.0,
+          67.9,
+          88.0,
+          6.4
+        ]
+      }
+    ]
+  },
+  "05-clefairy.jpg": {
+    "name_box": [
+      16.2,
+      3.6,
+      54.0,
+      7.2
+    ],
+    "moves": [
+      {
+        "name": "Moon-Watching Party",
+        "kind": "ability",
+        "box": [
+          6.0,
+          52.2,
+          88.0,
+          6.8
+        ]
+      },
+      {
+        "name": "Wonder Storm",
+        "kind": "move",
+        "box": [
+          6.0,
+          70.3,
+          88.0,
+          6.4
+        ]
+      }
+    ]
+  },
+  "06-corphish.jpg": {
+    "name_box": [
+      17.88,
+      3.42,
+      32,
+      7.78
+    ],
+    "moves": [
+      {
+        "name": "Water Gun",
+        "kind": "move",
+        "box": [
+          6.0,
+          58.83,
+          88.0,
+          6.4
+        ]
+      },
+      {
+        "name": "Crabhammer",
+        "kind": "move",
+        "box": [
+          6.0,
+          67.8,
+          88.0,
+          6.4
+        ]
+      }
+    ]
+  },
+  "07-chandelure.jpg": {
+    "name_box": [
+      16.2,
+      3.6,
+      54.0,
+      7.2
+    ],
+    "moves": [
+      {
+        "name": "Combustion Chain",
+        "kind": "move",
+        "box": [
+          6.0,
+          56.4,
+          88.0,
+          6.4
+        ]
+      },
+      {
+        "name": "Heat Blast",
+        "kind": "move",
+        "box": [
+          6.0,
+          71.4,
+          88.0,
+          6.4
+        ]
+      }
+    ]
+  },
+  "08-exeggcute.jpg": {
+    "name_box": [
+      16.2,
+      3.6,
+      54.0,
+      7.2
+    ],
+    "moves": [
+      {
+        "name": "Psy Bolt",
+        "kind": "move",
+        "box": [
+          6.0,
+          60.9,
+          88.0,
+          6.4
+        ]
+      }
+    ]
+  },
+  "09-riolu.jpg": {
+    "name_box": [
+      18.12,
+      3.64,
+      32,
+      6.4
+    ],
+    "moves": [
+      {
+        "name": "Low Kick",
+        "kind": "move",
+        "box": [
+          6.0,
+          62.7,
+          88.0,
+          6.4
+        ]
+      }
+    ]
+  },
+  "10-shuppet.jpg": {
+    "name_box": [
+      16.2,
+      3.6,
+      54.0,
+      7.2
+    ],
+    "moves": [
+      {
+        "name": "Will-O-Wisp",
+        "kind": "move",
+        "box": [
+          6.0,
+          62.5,
+          88.0,
+          6.4
+        ]
+      }
+    ]
+  },
+  "11-hatenna.jpg": {
+    "name_box": [
+      18.12,
+      3.15,
+      32,
+      6.47
+    ],
+    "moves": [
+      {
+        "name": "Stampede",
+        "kind": "move",
+        "box": [
+          6.0,
+          58.86,
+          88.0,
+          6.4
+        ]
+      },
+      {
+        "name": "Magical Shot",
+        "kind": "move",
+        "box": [
+          6.0,
+          68.13,
+          88.0,
+          6.4
+        ]
+      }
+    ]
+  },
+  "12-lapras.jpg": {
+    "name_box": [
+      18.25,
+      3.0,
+      32,
+      7.89
+    ],
+    "moves": [
+      {
+        "name": "Wintry Call",
+        "kind": "move",
+        "box": [
+          6.0,
+          56.86,
+          88.0,
+          6.4
+        ]
+      },
+      {
+        "name": "Icy Wind",
+        "kind": "move",
+        "box": [
+          6.0,
+          69.07,
+          88.0,
+          6.4
+        ]
+      }
+    ]
+  },
+  "13-impidimp.jpg": {
+    "name_box": [
+      16.2,
+      3.6,
+      54.0,
+      7.2
+    ],
+    "moves": [
+      {
+        "name": "Call for Family",
+        "kind": "move",
+        "box": [
+          6.0,
+          56.56,
+          88.0,
+          6.4
+        ]
+      },
+      {
+        "name": "Bite",
+        "kind": "move",
+        "box": [
+          6.0,
+          71.42,
+          88.0,
+          6.4
+        ]
+      }
+    ]
+  },
+  "14-cherubi.jpg": {
+    "name_box": [
+      17.75,
+      3.0,
+      32,
+      8.45
+    ],
+    "moves": [
+      {
+        "name": "Leafage",
+        "kind": "move",
+        "box": [
+          6.0,
+          63.1,
+          88.0,
+          6.4
+        ]
+      }
+    ]
+  },
+  "15-hatenna.jpg": {
+    "name_box": [
+      16.2,
+      3.6,
+      54.0,
+      7.2
+    ],
+    "moves": [
+      {
+        "name": "Stampede",
+        "kind": "move",
+        "box": [
+          6.0,
+          58.7,
+          88.0,
+          6.4
+        ]
+      },
+      {
+        "name": "Magical Shot",
+        "kind": "move",
+        "box": [
+          6.0,
+          68.2,
+          88.0,
+          6.4
+        ]
+      }
+    ]
+  },
+  "16-turtwig.jpg": {
+    "name_box": [
+      17.75,
+      3.18,
+      32,
+      7.45
+    ],
+    "moves": [
+      {
+        "name": "Bite",
+        "kind": "move",
+        "box": [
+          6.0,
+          58.32,
+          88.0,
+          6.4
+        ]
+      },
+      {
+        "name": "Headbutt Bounce",
+        "kind": "move",
+        "box": [
+          6.0,
+          67.8,
+          88.0,
+          6.4
+        ]
+      }
+    ]
+  },
+  "17-axew.jpg": {
+    "name_box": [
+      16.2,
+      3.6,
+      54.0,
+      7.2
+    ],
+    "moves": [
+      {
+        "name": "Ultra Evolution",
+        "kind": "move",
+        "box": [
+          6.0,
+          60.8,
+          88.0,
+          6.4
+        ]
+      }
+    ]
+  },
+  "18-inkay.jpg": {
+    "name_box": [
+      16.2,
+      3.6,
+      54.0,
+      7.2
+    ],
+    "moves": [
+      {
+        "name": "Call for Family",
+        "kind": "move",
+        "box": [
+          6.0,
+          56.89,
+          88.0,
+          6.4
+        ]
+      },
+      {
+        "name": "Tackle",
+        "kind": "move",
+        "box": [
+          6.0,
+          71.59,
+          88.0,
+          6.4
+        ]
+      }
+    ]
+  },
+  "19-zapdos.jpg": {
+    "name_box": [
+      16.2,
+      3.6,
+      54.0,
+      7.2
+    ],
+    "moves": [
+      {
+        "name": "Thunder Wave",
+        "kind": "move",
+        "box": [
+          6.0,
+          56.91,
+          88.0,
+          6.4
+        ]
+      },
+      {
+        "name": "Thunderbolt",
+        "kind": "move",
+        "box": [
+          6.0,
+          68.69,
+          88.0,
+          6.4
+        ]
+      }
+    ]
+  },
+  "20-grubbin.jpg": {
+    "name_box": [
+      18.18,
+      3.0,
+      32,
+      7.87
+    ],
+    "moves": [
+      {
+        "name": "Energize",
+        "kind": "move",
+        "box": [
+          6.0,
+          56.95,
+          88.0,
+          6.4
+        ]
+      },
+      {
+        "name": "Surprise Attack",
+        "kind": "move",
+        "box": [
+          6.0,
+          68.88,
+          88.0,
+          6.4
+        ]
+      }
+    ]
+  },
+  "21-roselia.jpg": {
+    "name_box": [
+      17.99,
+      3.14,
+      32,
+      8.36
+    ],
+    "moves": [
+      {
+        "name": "Soothing Scent",
+        "kind": "move",
+        "box": [
+          6.0,
+          60.7,
+          88.0,
+          6.4
+        ]
+      }
+    ]
+  },
+  "22-scorbunny.jpg": {
+    "name_box": [
+      17.49,
+      3.38,
+      33.33,
+      7.5
+    ],
+    "moves": [
+      {
+        "name": "Headbutt",
+        "kind": "move",
+        "box": [
+          6.0,
+          63.06,
+          88.0,
+          6.4
+        ]
+      }
+    ]
+  },
+  "23-emolga.jpg": {
+    "name_box": [
+      18.14,
+      3.61,
+      32,
+      7.4
+    ],
+    "moves": [
+      {
+        "name": "Thunder Shock",
+        "kind": "move",
+        "box": [
+          6.0,
+          60.66,
+          88.0,
+          6.4
+        ]
+      }
+    ]
+  },
+  "24-yanma.jpg": {
+    "name_box": [
+      18.09,
+      3.27,
+      32,
+      6.4
+    ],
+    "moves": [
+      {
+        "name": "Swoop Across",
+        "kind": "move",
+        "box": [
+          6.0,
+          56.76,
+          88.0,
+          6.4
+        ]
+      },
+      {
+        "name": "Cutting Wind",
+        "kind": "move",
+        "box": [
+          6.0,
+          71.78,
+          88.0,
+          6.4
+        ]
+      }
+    ]
+  },
+  "25-slugma.jpg": {
+    "name_box": [
+      17.71,
+      3.29,
+      32,
+      7.41
+    ],
+    "moves": [
+      {
+        "name": "Draw In",
+        "kind": "move",
+        "box": [
+          6.0,
+          56.6,
+          88.0,
+          6.4
+        ]
+      },
+      {
+        "name": "Combustion",
+        "kind": "move",
+        "box": [
+          6.0,
+          71.8,
+          88.0,
+          6.4
+        ]
+      }
+    ]
+  },
+  "26-galarian-meowth.jpg": {
+    "name_box": [
+      17.59,
+      3.8,
+      39.85,
+      6.41
+    ],
+    "moves": [
+      {
+        "name": "Fasten Claws",
+        "kind": "move",
+        "box": [
+          6.0,
+          60.99,
+          88.0,
+          6.4
+        ]
+      }
+    ]
+  },
+  "27-aron.jpg": {
+    "name_box": [
+      17.86,
+      3.63,
+      32,
+      6.4
+    ],
+    "moves": [
+      {
+        "name": "Ram",
+        "kind": "move",
+        "box": [
+          6.0,
+          58.8,
+          88.0,
+          6.4
+        ]
+      },
+      {
+        "name": "Slight Intrusion",
+        "kind": "move",
+        "box": [
+          6.0,
+          67.7,
+          88.0,
+          6.4
+        ]
+      }
+    ]
+  },
+  "28-electabuzz.jpg": {
+    "name_box": [
+      17.84,
+      3.0,
+      34.09,
+      8.5
+    ],
+    "moves": [
+      {
+        "name": "Thunder Wave",
+        "kind": "move",
+        "box": [
+          6.0,
+          56.18,
+          88.0,
+          6.4
+        ]
+      },
+      {
+        "name": "Head Bolt",
+        "kind": "move",
+        "box": [
+          6.0,
+          71.14,
+          88.0,
+          6.4
+        ]
+      }
+    ]
+  },
+  "29-shinx.jpg": {
+    "name_box": [
+      16.2,
+      3.6,
+      54.0,
+      7.2
+    ],
+    "moves": [
+      {
+        "name": "Gnaw",
+        "kind": "move",
+        "box": [
+          6.0,
+          62.28,
+          88.0,
+          6.4
+        ]
+      }
+    ]
+  },
+  "30-eevee.jpg": {
+    "name_box": [
+      18.18,
+      3.27,
+      32,
+      6.4
+    ],
+    "moves": [
+      {
+        "name": "Continuous Steps",
+        "kind": "move",
+        "box": [
+          6.0,
+          60.68,
+          88.0,
+          6.4
+        ]
+      }
+    ]
+  },
+  "31-charizard.jpg": {
+    "name_box": [
+      17.84,
+      3.03,
+      32,
+      6.4
+    ],
+    "moves": [
+      {
+        "name": "Battle Sense",
+        "kind": "ability",
+        "box": [
+          6.0,
+          52.13,
+          88.0,
+          6.8
+        ]
+      },
+      {
+        "name": "Royal Blaze",
+        "kind": "move",
+        "box": [
+          6.0,
+          67.29,
+          88.0,
+          6.4
+        ]
+      }
+    ]
+  },
+  "32-hawlucha.jpg": {
+    "name_box": [
+      18.55,
+      3.03,
+      32,
+      6.4
+    ],
+    "moves": [
+      {
+        "name": "Showboating Pose",
+        "kind": "move",
+        "box": [
+          6.0,
+          56.6,
+          88.0,
+          6.4
+        ]
+      },
+      {
+        "name": "Cross-Cut",
+        "kind": "move",
+        "box": [
+          6.0,
+          68.6,
+          88.0,
+          6.4
+        ]
+      }
+    ]
+  },
+  "33-rockruff.jpg": {
+    "name_box": [
+      17.78,
+      3.0,
+      32,
+      6.4
+    ],
+    "moves": [
+      {
+        "name": "Invite Out",
+        "kind": "move",
+        "box": [
+          6.0,
+          56.09,
+          88.0,
+          6.4
+        ]
+      },
+      {
+        "name": "Smash Kick",
+        "kind": "move",
+        "box": [
+          6.0,
+          71.1,
+          88.0,
+          6.4
+        ]
+      }
+    ]
+  },
+  "34-pancham.jpg": {
+    "name_box": [
+      17.63,
+      3.45,
+      32,
+      6.4
+    ],
+    "moves": [
+      {
+        "name": "Chop",
+        "kind": "move",
+        "box": [
+          6.0,
+          62.87,
+          88.0,
+          6.4
+        ]
+      }
+    ]
+  },
+  "35-sawk.jpg": {
+    "name_box": [
+      17.9,
+      3.45,
+      32,
+      6.4
+    ],
+    "moves": [
+      {
+        "name": "Sweep the Leg",
+        "kind": "move",
+        "box": [
+          6.0,
+          60.94,
+          88.0,
+          6.4
+        ]
+      }
+    ]
+  },
+  "36-nosepass.jpg": {
+    "name_box": [
+      18.05,
+      3.51,
+      32,
+      7.4
+    ],
+    "moves": [
+      {
+        "name": "Ram",
+        "kind": "move",
+        "box": [
+          6.0,
+          62.55,
+          88.0,
+          6.4
+        ]
+      }
+    ]
+  },
+  "37-pawniard.jpg": {
+    "name_box": [
+      19.63,
+      3.0,
+      32,
+      8.32
+    ],
+    "moves": [
+      {
+        "name": "Reckless Charge",
+        "kind": "move",
+        "box": [
+          6.0,
+          60.84,
+          88.0,
+          6.4
+        ]
+      }
+    ]
+  },
+  "38-eevee.jpg": {
+    "name_box": [
+      18.94,
+      3.42,
+      32,
+      6.4
+    ],
+    "moves": [
+      {
+        "name": "Colorful Catch",
+        "kind": "move",
+        "box": [
+          6.0,
+          56.44,
+          88.0,
+          6.4
+        ]
+      },
+      {
+        "name": "Headbutt",
+        "kind": "move",
+        "box": [
+          6.0,
+          71.54,
+          88.0,
+          6.4
+        ]
+      }
+    ]
+  },
+  "39-yungoos.jpg": {
+    "name_box": [
+      17.16,
+      3.0,
+      32,
+      7.5
+    ],
+    "moves": [
+      {
+        "name": "Sharp Fang",
+        "kind": "move",
+        "box": [
+          6.0,
+          62.65,
+          88.0,
+          6.4
+        ]
+      }
+    ]
+  },
+  "40-kubfu.jpg": {
+    "name_box": [
+      17.96,
+      3.0,
+      32,
+      6.89
+    ],
+    "moves": [
+      {
+        "name": "Training",
+        "kind": "move",
+        "box": [
+          6.0,
+          57.2,
+          88.0,
+          6.4
+        ]
+      },
+      {
+        "name": "Elbow Strike",
+        "kind": "move",
+        "box": [
+          6.0,
+          71.79,
+          88.0,
+          6.4
+        ]
+      }
+    ]
+  },
+  "41-jigglypuff.jpg": {
+    "name_box": [
+      16.2,
+      3.6,
+      54.0,
+      7.2
+    ],
+    "moves": [
+      {
+        "name": "Pound",
+        "kind": "move",
+        "box": [
+          6.0,
+          57.6,
+          88.0,
+          6.4
+        ]
+      },
+      {
+        "name": "Let's All Rollout",
+        "kind": "move",
+        "box": [
+          6.0,
+          67.2,
+          88.0,
+          6.4
+        ]
+      }
+    ]
+  },
+  "42-blipbug.jpg": {
+    "name_box": [
+      17.79,
+      3.0,
+      32,
+      7.77
+    ],
+    "moves": [
+      {
+        "name": "Gnaw",
+        "kind": "move",
+        "box": [
+          6.0,
+          62.53,
+          88.0,
+          6.4
+        ]
+      }
+    ]
+  },
+  "43-dragonite.jpg": {
+    "name_box": [
+      16.2,
+      3.6,
+      54.0,
+      7.2
+    ],
+    "moves": [
+      {
+        "name": "Jet Cruise",
+        "kind": "ability",
+        "box": [
+          6.0,
+          52.8,
+          88.0,
+          6.8
+        ]
+      },
+      {
+        "name": "Dragon Pulse",
+        "kind": "move",
+        "box": [
+          6.0,
+          68.6,
+          88.0,
+          6.4
+        ]
+      }
+    ]
+  },
+  "44-diglett.jpg": {
+    "name_box": [
+      16.2,
+      3.6,
+      54.0,
+      7.2
+    ],
+    "moves": [
+      {
+        "name": "Dig",
+        "kind": "move",
+        "box": [
+          6.0,
+          64.7,
+          88.0,
+          6.4
+        ]
+      }
+    ]
+  },
+  "45-shinx.jpg": {
+    "name_box": [
+      17.55,
+      3.42,
+      32,
+      6.4
+    ],
+    "moves": [
+      {
+        "name": "Thunder Jolt",
+        "kind": "move",
+        "box": [
+          6.0,
+          60.82,
+          88.0,
+          6.4
+        ]
+      }
+    ]
+  }
+}

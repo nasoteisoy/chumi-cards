@@ -46,6 +46,6 @@ Add a new group when two scans are truly the same card. Then rebuild.
 
 ## Names out loud
 
-Opening a card (or swiping to the next one) plays the same name clip used by [Pokédex Terminal v5](https://nasoteisoy.github.io/ChummyPokeDex/) — the files in `audio/names/`. A speaker button in the viewer replays it. The header mute icon is saved in the browser.
+Tap the printed name at the top of a card to play the same name clip used by [Pokédex Terminal v5](https://nasoteisoy.github.io/ChummyPokeDex/) — the files in `audio/names/`. A speaker button in the viewer also replays the name. Tap a printed attack or Ability name to hear that move. Opening and swiping stay silent. The header mute icon is saved in the browser.
 
 Galarian Meowth has no matching clip there, so the browser reads “Galarian Meowth” aloud instead. To rebuild audio paths after adding scans, keep `audio/national-ids.json` and `audio/form-overrides.json` next to the clips, then run `build.py`.

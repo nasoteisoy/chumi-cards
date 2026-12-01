@@ -10,7 +10,7 @@
   <meta name="apple-mobile-web-app-title" content="Chumi's Cards">
   <meta name="description" content="A simple photo gallery of Chumi's cards.">
   <title>Chumi's Cards</title>
-  <link rel="stylesheet" href="css/style.css?v=r2">
+  <link rel="stylesheet" href="css/style.css?v=r3">
   <link rel="manifest" href="manifest.json">
   <link rel="icon" type="image/png" href="img/favicon.png">
   <link rel="apple-touch-icon" href="img/icon-192.png">
@@ -85,7 +85,10 @@
       </svg>
     </button>
     <div id="stage" class="stage">
-      <img id="viewer-img" alt="">
+      <div id="img-wrap" class="img-wrap">
+        <img id="viewer-img" alt="">
+        <div id="hotspots" class="hotspots" aria-hidden="false"></div>
+      </div>
     </div>
     <div class="viewer-meta">
       <button type="button" id="prev-btn" class="icon-btn meta-nav" aria-label="Previous card">
@@ -111,6 +114,6 @@
     </div>
   </div>
 
-  <script src="js/app.js?v=r2"></script>
+  <script src="js/app.js?v=r3"></script>
 </body>
 </html>
